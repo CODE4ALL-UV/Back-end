@@ -51,7 +51,7 @@ SERVICES = (
     assessment,          # Ejercicios y evaluación: respuestas y resumen
     progress_tracking,   # Progreso y seguimiento: panel del director
     accessibility,       # Accesibilidad: Braille, subtítulos de YouTube
-    multimodal,          # Interacción multimodal: señas con la cámara
+    multimodal,          # Interacción multimodal: señas y labios con la cámara
     device_management,   # Infraestructura: estado del sistema
 )
 

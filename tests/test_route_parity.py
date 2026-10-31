@@ -47,9 +47,13 @@ MONOLITH_ROUTES = {
 }
 
 # Lo nuevo: el estado del sistema (device-management), los cursos por
-# docente (course-content y progress-tracking), y en user-management la
-# entrada con Facebook y la recuperación de contraseña.
+# docente (course-content y progress-tracking), en user-management la
+# entrada con Facebook y la recuperación de contraseña, y la lectura de labios
+# (multimodal).
 NEW_ROUTES = {
+    "GET /api/lips/status",
+    "POST /api/lips/landmarks",
+    "POST /api/lips/read",
     "POST /api/auth/facebook",
     "POST /api/auth/password/forgot",
     "POST /api/auth/password/reset",

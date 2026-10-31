@@ -21,7 +21,7 @@ FastAPI. Más abajo se explica por qué se hizo así y cómo cambiarlo.
 | Ejercicios y evaluación | [assessment-backend-service](https://github.com/CODE4ALL-UV/assessment-backend-service) | `assessment_service` | `/api/analytics/*` | `QuizAnswer`, `ActivityCompletion` |
 | Progreso y seguimiento | [progress-tracking-backend-service](https://github.com/CODE4ALL-UV/progress-tracking-backend-service) | `progress_tracking_service` | `/api/director/*`, `/api/oversight/*` | `student_performance`, `TeacherReview`, `ContentReview` |
 | Accesibilidad y adaptación | [accessibility-backend-service](https://github.com/CODE4ALL-UV/accessibility-backend-service) | `accessibility_service` | `/api/braille/*`, `/api/youtube/*` | — |
-| Interacción multimodal | [multimodal-interaction-backend-service](https://github.com/CODE4ALL-UV/multimodal-interaction-backend-service) | `multimodal_service` | `/api/signs/*` | — |
+| Interacción multimodal | [multimodal-interaction-backend-service](https://github.com/CODE4ALL-UV/multimodal-interaction-backend-service) | `multimodal_service` | `/api/signs/*`, `/api/lips/*` | — |
 | Infraestructura y dispositivos | [device-management-backend-service](https://github.com/CODE4ALL-UV/device-management-backend-service) | `device_management_service` | `/api/system/*` | — |
 | Base de datos / persistencia | [neon-storage-backend-service](https://github.com/CODE4ALL-UV/neon-storage-backend-service) | `neon_storage` | — | define todas |
 
